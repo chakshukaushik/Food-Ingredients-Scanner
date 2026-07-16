@@ -1,0 +1,7 @@
+{
+  "functions": {
+    "api/detect.py": {
+      "maxDuration": 20
+    }
+  }
+}
